@@ -5,6 +5,12 @@ import java.util.List;
 import java.util.Map;
 
 public class Capacity {
+    public Capacity() {
+    }
+
+    public Capacity(String type, boolean counters) {
+        this.type = type;
+    }
 
     @SizeRule(min = 0, max = 50)
     private String type;
@@ -35,6 +41,10 @@ public class Capacity {
     private List<Counter> counters;
 
     public Capacity() {
+    }
+
+    public Capacity(String type, boolean counters) {
+        this.type = type;
     }
 
     private byte[] getTypes() {
