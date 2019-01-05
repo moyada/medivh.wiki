@@ -5,7 +5,7 @@
 
 [Features](Features)
 
-# Examples
+# Usage
 [@NumberRule](@NumberRule)
 
 [@SizeRule](@SizeRule)
