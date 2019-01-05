@@ -1,11 +1,11 @@
 # Overview
 [Quick start](Quick-start)
 
-[Examples](Examples)
+[Usage](usage)
 
 [Features](Features)
 
-# Usage
+# Examples
 [@NumberRule](@NumberRule)
 
 [@SizeRule](@SizeRule)
