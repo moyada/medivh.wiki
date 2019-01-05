@@ -1,4 +1,4 @@
-# Configuration Check
+# Configure Check
 
 [Case_1](Method_Case_1)
 
@@ -10,7 +10,7 @@
 
 [Case_5](Method_Case_5)
 
-# Configuration Rule
+# Configure Rule
 [@NumberRule](@NumberRule)
 
 [@SizeRule](@SizeRule)
