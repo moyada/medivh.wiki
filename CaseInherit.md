@@ -103,16 +103,7 @@ public class CaseInherit {
     }
 
     public int count(Product product) {
-        if (product == null) {
-            throw new IllegalArgumentException("Invalid input parameter, cause product is null");
-        } else {
-            String mvar_0 = product.invalid0();
-            if (mvar_0 != null) {
-                throw new IllegalArgumentException("Invalid input parameter, cause " + mvar_0);
-            } else {
-                return 1000;
-            }
-        }
+        return 1000;
     }
 }
 ```
