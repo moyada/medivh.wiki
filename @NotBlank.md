@@ -4,7 +4,7 @@ import io.moyada.medivh.annotation.NotBlank;
 public class Person {
 
     @NotBlank
-    private String name;
+    public abstract String getName();
 }
 ```
 
@@ -13,17 +13,17 @@ public class Person {
 ```
 import io.moyada.medivh.support.Util;
 
-public class Person {
-    private String name;
-
+public abstract class Person {
     public Person() {
     }
 
+    public abstract String getName();
+
     public String invalid0() {
-        if (this.name == null) {
-            return "name is null";
+        if (this.getName() == null) {
+            return "getName() is null";
         } else {
-            return Util.isBlank(this.name) ? "name is blank" : null;
+            return Util.isBlank(this.getName()) ? "getName() is blank" : null;
         }
     }
 }
