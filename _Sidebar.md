@@ -5,7 +5,7 @@
 
 [Features](Features)
 
-# Examples
+# As parameter
 [@NumberRule](@NumberRule)
 
 [@SizeRule](@SizeRule)
@@ -19,3 +19,7 @@
 [@Throw](@Throw)
 
 [@Return](@Return)
+
+[Interface](Interface)
+
+# Method
