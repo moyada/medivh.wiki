@@ -5,17 +5,17 @@ import io.moyada.medivh.annotation.SizeRule;
 
 import java.util.List;
 
-public class Product {
+public interface Product {
 
-    private String name;
+    String getName();
 
     @Nullable
     @NotBlank
-    private String type;
+    String getType();
 
     @Nullable
     @SizeRule(min = 0)
-    private List<Capacity> total;
+    List<Capacity> total();
 }
 ```
 
@@ -25,21 +25,20 @@ public class Product {
 import io.moyada.medivh.support.Util;
 import java.util.List;
 
-public class Product {
-    private String name;
-    private String type;
-    private List<Capacity> total;
+public interface Product {
+    String getName();
 
-    public Product() {
-    }
+    String getType();
 
-    public String invalid0() {
-        if (this.type != null && Util.isBlank(this.type)) {
-            return "type is blank";
-        } else if (this.total != null && this.total.size() < 0) {
-            return "total.size() less than 0";
+    List<Capacity> total();
+
+    default String invalid0() {
+        if (this.getName() == null) {
+            return "getName() is null";
+        } else if (this.getType() != null && Util.isBlank(this.getType())) {
+            return "getType() is blank";
         } else {
-            return this.name == null ? "name is null" : null;
+            return this.total() != null && this.total().size() < 0 ? "total().size() less than 0" : null;
         }
     }
 }
