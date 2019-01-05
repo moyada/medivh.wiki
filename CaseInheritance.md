@@ -2,7 +2,7 @@
 import io.moyada.medivh.annotation.*;
 
 @Throw
-public class CaseInherit {
+public class CaseInheritance {
 
     public boolean save(@NotNull String name,
                         @Throw(NumberFormatException.class) @NumberRule(min = "0.0") double price,
@@ -44,8 +44,8 @@ public class CaseInherit {
 ```
 import io.moyada.medivh.support.Util;
 
-public class CaseInherit {
-    public CaseInherit() {
+public class CaseInheritance {
+    public CaseInheritance() {
     }
 
     public boolean save(String name, double price, boolean putaway) {
