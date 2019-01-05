@@ -10,6 +10,12 @@
 
 [@SizeRule](@SizeRule)
 
+[@NotBlank](@NotBlank)
+
+[@NotNull](@NotNull)
+
+[@Nullable](@Nullable)
+
 [@Throw](@Throw)
 
 [@Return](@Return)
