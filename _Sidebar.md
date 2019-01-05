@@ -1,4 +1,4 @@
-# Use on method
+# Configuration Check
 
 [Case_1](Method_Case_1)
 
