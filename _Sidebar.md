@@ -24,12 +24,12 @@
 
 # Method usage
 
-[Simple_1](Method_Usage_1)
+[Case_1](Method_Case_1)
 
-[Simple_2](Method_Usage_2)
+[Case_2](Method_Case_2)
 
-[Simple_3](Method_Usage_3)
+[Case_3](Method_Case_3)
 
-[Simple_4](Method_Usage_4)
+[Case_4](Method_Case_4)
 
-[Simple_5](Method_Usage_5)
+[Case_5](Method_Case_5)
