@@ -16,12 +16,6 @@
 
 [@Nullable](@Nullable)
 
-[@Throw](@Throw)
-
-[@Return](@Return)
-
-[Interface](Interface)
-
 # Method usage
 
 [Case_1](Method_Case_1)
