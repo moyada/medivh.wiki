@@ -4,7 +4,7 @@
 
 [@Return](CaseReturn)
 
-[Inherit](CaseInherit)
+[Inheritance](CaseInheritance)
 
 # Configure Rule
 [@NumberRule](@NumberRule)
