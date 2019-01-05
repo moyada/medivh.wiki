@@ -10,20 +10,16 @@ public class CaseReturn {
         return true;
     }
 
-    @Return("0")
-    public int count(@NumberRule(min = "0") Double price) {
+    public int count(@Return("0") @NumberRule(min = "0") Double price) {
         return 1000;
     }
 
-    @Return("null")
-    public Capacity get(@NotBlank String name,
-                       @Return({"test", "true"}) @NumberRule(min = "0") byte type) {
+    public Capacity get(@Return("null") @NotBlank String name,
+                        @Return({"test", "true"}) @NumberRule(min = "0") byte type) {
         return new Capacity();
     }
 
-    @Return("null")
-    public Product find(@NotBlank String name,
-                       @Return(type = Item.class) @NumberRule(min = "0") byte type) {
+    public Product find(@Return(type = Item.class) @NotBlank String name) {
         return null;
     }
 
@@ -85,13 +81,11 @@ public class CaseReturn {
         }
     }
 
-    public Product find(String name, byte type) {
+    public Product find(String name) {
         if (name == null) {
-            return null;
-        } else if (Util.isBlank(name)) {
-            return null;
+            return new CaseReturn.Item();
         } else {
-            return type < 0 ? new CaseReturn.Item() : null;
+            return Util.isBlank(name) ? new CaseReturn.Item() : null;
         }
     }
 
