@@ -1,4 +1,7 @@
 ```
+import io.moyada.medivh.annotation.Return;
+import io.moyada.medivh.annotation.Throw;
+
 public class Case2 {
 
     @Return("false")
