@@ -1,14 +1,3 @@
-# Use in class
-[@NumberRule](@NumberRule)
-
-[@SizeRule](@SizeRule)
-
-[@NotBlank](@NotBlank)
-
-[@NotNull](@NotNull)
-
-[@Nullable](@Nullable)
-
 # Use on method
 
 [Case_1](Method_Case_1)
@@ -20,3 +9,14 @@
 [Case_4](Method_Case_4)
 
 [Case_5](Method_Case_5)
+
+# Configuration Rule
+[@NumberRule](@NumberRule)
+
+[@SizeRule](@SizeRule)
+
+[@NotBlank](@NotBlank)
+
+[@NotNull](@NotNull)
+
+[@Nullable](@Nullable)
