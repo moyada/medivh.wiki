@@ -1,11 +1,4 @@
-# Overview
-[Quick start](Quick-start)
-
-[Usage](usage)
-
-[Features](Features)
-
-# As parameter
+# Use in class
 [@NumberRule](@NumberRule)
 
 [@SizeRule](@SizeRule)
@@ -16,7 +9,7 @@
 
 [@Nullable](@Nullable)
 
-# Method usage
+# Use on method
 
 [Case_1](Method_Case_1)
 
