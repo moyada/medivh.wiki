@@ -1,17 +1,48 @@
 ```
 import io.moyada.medivh.annotation.Return;
-import io.moyada.medivh.annotation.Throw;
 
-public class Case2 {
+public class CaseReturn {
 
-    @Return("false")
-    public boolean save(@NotNull String name,
-                        @NumberRule(min = "0") Double price,
-                        @Throw Counter counter) {
+    public boolean exist(@Return("false") @NotNull String name,
+                         @NumberRule(min = "0") Double price) {
         System.out.println(name);
         System.out.println(price);
-        System.out.println(counter);
         return true;
+    }
+
+    @Return("0")
+    public int count(@NumberRule(min = "0") Double price) {
+        return 1000;
+    }
+
+    @Return("null")
+    public Capacity get(@NotBlank String name,
+                       @Return({"test", "true"}) @NumberRule(min = "0") byte type) {
+        return new Capacity();
+    }
+
+    @Return("null")
+    public Product find(@NotBlank String name,
+                       @Return(type = Item.class) @NumberRule(min = "0") byte type) {
+        return null;
+    }
+
+    static class Item implements Product {
+
+        @Override
+        public String getName() {
+            return null;
+        }
+
+        @Override
+        public String getType() {
+            return null;
+        }
+
+        @Override
+        public List<Capacity> total() {
+            return null;
+        }
     }
 }
 ```
@@ -19,29 +50,65 @@ public class Case2 {
 ## After Compiled
 
 ```
-public class Case2 {
-    public Case2() {
+import io.moyada.medivh.support.Util;
+import java.util.List;
+
+public class CaseReturn {
+    public CaseReturn() {
     }
 
-    public boolean save(String name, Double price, Counter counter) {
+    public boolean exist(String name, Double price) {
         if (name == null) {
             return false;
-        } else if (price == null) {
-            return false;
-        } else if (price < 0.0D) {
-            return false;
-        } else if (counter == null) {
-            throw new IllegalArgumentException("Invalid input parameter, cause counter is null");
         } else {
-            String mvar_0 = counter.invalid0();
-            if (mvar_0 != null) {
-                throw new IllegalArgumentException("Invalid input parameter, cause " + mvar_0);
-            } else {
-                System.out.println(name);
-                System.out.println(price);
-                System.out.println(counter);
-                return true;
-            }
+            System.out.println(name);
+            System.out.println(price);
+            return true;
+        }
+    }
+
+    public int count(Double price) {
+        if (price == null) {
+            return 0;
+        } else {
+            return price < 0.0D ? 0 : 1000;
+        }
+    }
+
+    public Capacity get(String name, byte type) {
+        if (name == null) {
+            return null;
+        } else if (Util.isBlank(name)) {
+            return null;
+        } else {
+            return type < 0 ? new Capacity("test", true) : new Capacity();
+        }
+    }
+
+    public Product find(String name, byte type) {
+        if (name == null) {
+            return null;
+        } else if (Util.isBlank(name)) {
+            return null;
+        } else {
+            return type < 0 ? new CaseReturn.Item() : null;
+        }
+    }
+
+    static class Item implements Product {
+        Item() {
+        }
+
+        public String getName() {
+            return null;
+        }
+
+        public String getType() {
+            return null;
+        }
+
+        public List<Capacity> total() {
+            return null;
         }
     }
 }
