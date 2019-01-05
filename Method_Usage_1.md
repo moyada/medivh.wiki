@@ -3,7 +3,7 @@ import io.moyada.medivh.annotation.NotNull;
 import io.moyada.medivh.annotation.NumberRule;
 import io.moyada.medivh.annotation.Throw;
 
-public class Simple {
+public class Case1 {
 
     public void save(@Throw @NotNull String name,
                      @Throw(NumberFormatException.class) @NumberRule(min = "0") Double price,
@@ -18,15 +18,15 @@ public class Simple {
 ## After Compiled
 
 ```
-public class Simple {
-    public Simple() {
+public class Case1 {
+    public Case1() {
     }
 
-    public void save(String name, Double price, Counter counter) {
+    public void save(String name, double price, Counter counter) {
         if (name == null) {
             throw new IllegalArgumentException("Invalid input parameter, cause name is null");
-        } else if (price == null) {
-            throw new NumberFormatException("Invalid input parameter, cause price is null");
+        } else if (price < 0.0D) {
+            throw new NumberFormatException("Invalid input parameter, cause price less than 0.0");
         } else if (counter == null) {
             throw new IllegalArgumentException("Invalid input parameter, cause counter is null");
         } else {
