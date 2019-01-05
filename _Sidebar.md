@@ -22,4 +22,7 @@
 
 [Interface](Interface)
 
-# Method
+# Method usage
+[Simple](Method_Usage_Simple)
+
+[Simple2](Method_Usage_2)
