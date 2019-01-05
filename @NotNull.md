@@ -1,6 +1,8 @@
 ```
 import io.moyada.medivh.annotation.NotNull;
+import io.moyada.medivh.annotation.Variable;
 
+@Variable("check0")
 public class Param {
 
     @NotNull
@@ -21,7 +23,7 @@ public class Param {
     public Param() {
     }
 
-    public String invalid0() {
+    public String check0() {
         if (this.name == null) {
             return "name is null";
         } else {
