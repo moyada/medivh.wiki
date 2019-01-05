@@ -1,8 +1,8 @@
 # Configure Check
 
-[Case_1](Method_Case_1)
+[@Throw](CaseThrow)
 
-[Case_2](Method_Case_2)
+[@Return](CaseReturn)
 
 [Case_3](Method_Case_3)
 
