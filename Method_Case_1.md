@@ -1,6 +1,4 @@
 ```
-import io.moyada.medivh.annotation.NotNull;
-import io.moyada.medivh.annotation.NumberRule;
 import io.moyada.medivh.annotation.Throw;
 
 public class Case1 {
