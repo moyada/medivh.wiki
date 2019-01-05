@@ -6,6 +6,8 @@ public class Case5 {
     }
 
     interface Result {
+
+        boolean isSuccess();
     }
 
     static class MsgResult implements Result {
@@ -18,6 +20,11 @@ public class Case5 {
         int code;
 
         String msg;
+
+        @Override
+        public boolean isSuccess() {
+            return code == 200;
+        }
     }
 }
 ```
@@ -41,9 +48,14 @@ public class Case5 {
             this.code = code;
             this.msg = msg;
         }
+
+        public boolean isSuccess() {
+            return this.code == 200;
+        }
     }
 
     interface Result {
+        boolean isSuccess();
     }
 }
 ```
