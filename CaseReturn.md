@@ -46,11 +46,24 @@ public class CaseReturn {
 ## After Compiled
 
 ```
-import io.moyada.medivh.support.Util;
-import java.util.List;
-
 public class CaseReturn {
     public CaseReturn() {
+    }
+
+    public static boolean isBlank(String str) {
+        int length = str.length();
+        if (length == 0) {
+            return true;
+        } else {
+            for(int i = 0; i < length; ++i) {
+                char ch = str.charAt(i);
+                if (ch != ' ') {
+                    return false;
+                }
+            }
+
+            return true;
+        }
     }
 
     public boolean exist(String name, Double price) {
@@ -74,7 +87,7 @@ public class CaseReturn {
     public Capacity get(String name, byte type) {
         if (name == null) {
             return null;
-        } else if (Util.isBlank(name)) {
+        } else if (isBlank(name)) {
             return null;
         } else {
             return type < 0 ? new Capacity((String)null, true) : new Capacity();
@@ -85,7 +98,7 @@ public class CaseReturn {
         if (name == null) {
             return new CaseReturn.Item();
         } else {
-            return Util.isBlank(name) ? new CaseReturn.Item() : null;
+            return isBlank(name) ? new CaseReturn.Item() : null;
         }
     }
 
