@@ -14,7 +14,7 @@ public class CaseInheritance {
     }
 
     @Return("null")
-    public Capacity get(@NotBlank String name,
+    public Capacity get(String name,
                         @Return({"test", "true"}) @NumberRule(min = "0") byte type) {
         return new Capacity();
     }
@@ -42,8 +42,6 @@ public class CaseInheritance {
 ## After Compiled
 
 ```
-import io.moyada.medivh.support.Util;
-
 public class CaseInheritance {
     public CaseInheritance() {
     }
@@ -63,8 +61,6 @@ public class CaseInheritance {
 
     public Capacity get(String name, byte type) {
         if (name == null) {
-            return null;
-        } else if (Util.isBlank(name)) {
             return null;
         } else {
             return type < 0 ? new Capacity("test", true) : new Capacity();
