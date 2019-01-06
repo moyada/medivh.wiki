@@ -15,7 +15,7 @@ public class CaseReturn {
     }
 
     public Capacity get(@Return("null") @NotBlank String name,
-                        @Return({"test", "true"}) @NumberRule(min = "0") byte type) {
+                        @Return({"null", "true"}) @NumberRule(min = "0") byte type) {
         return new Capacity();
     }
 
@@ -77,7 +77,7 @@ public class CaseReturn {
         } else if (Util.isBlank(name)) {
             return null;
         } else {
-            return type < 0 ? new Capacity("test", true) : new Capacity();
+            return type < 0 ? new Capacity((String)null, true) : new Capacity();
         }
     }
 
